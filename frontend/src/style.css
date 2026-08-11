@@ -1,3 +1,6 @@
+* {
+    box-sizing: border-box;
+}
 
 html {
     width: 100%;
@@ -17,6 +20,13 @@ body {
 ========================= */
 
 .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    
+    
     height: 80px;
     padding: 0 7%;
     display: flex;
@@ -26,6 +36,16 @@ body {
 
     background: white;
     border-bottom: 1px solid #ddd;
+
+    transition: transform 0.3s ease;
+}
+
+.navbar-visible {
+    transform: translateY(0);
+}
+
+.navbar-hidden {
+    transform: translateY(-100%);
 }
 
 .logo {
@@ -138,8 +158,9 @@ body {
     min-height: 580px;
 
     padding: 80px 7%;
+    padding-top: 135px;
 
-    box-sizing: border-box;
+
 
     display: flex;
     align-items: center;
@@ -381,6 +402,7 @@ body {
 ========================= */
 
 footer {
+    position: relative;
     padding: 50px 7%;
     background: #111;
     color: white;
@@ -1034,7 +1056,7 @@ footer .copyright {
     right: 7%;
     bottom: 35px;
 
-    color: #111;
+    color: #ddd;
     text-decoration: none;
 
     font-size: 14px;
@@ -1419,6 +1441,7 @@ body {
   position: relative;
   min-height: 620px;
   padding: 90px 7%;
+  padding-top: 135px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
@@ -1541,6 +1564,16 @@ body {
   line-height: 1.7;
 }
 
+.section-heading button {
+    border: none;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+.section-heading button:hover {
+    color: #ff4b00;
+}
+
 
 .bundle-grid {
   display: grid;
@@ -1551,6 +1584,12 @@ body {
 .bundle-card {
   overflow: hidden;
   background: #f5f4ef;
+
+  transition: transform 0.3s ease;
+}
+
+.bundle-card:hover {
+    transform: translateY(-5px);
 }
 
 .bundle-image {

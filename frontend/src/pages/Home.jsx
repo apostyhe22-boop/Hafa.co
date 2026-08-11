@@ -1,6 +1,5 @@
 import { useState } from 'react'
 
-
 function Home() {
   const [isContactOpen, setIsContactOpen] = useState(false)
 

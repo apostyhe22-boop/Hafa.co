@@ -15,6 +15,10 @@ function Footer() {
           Second Hand, First Choice.
         </p>
 
+        <p className="copyright">
+          © 2026 H.A.F.A CO All rights reserved.
+        </p>
+
         <button
           type="button"
           className="contact-admin"
@@ -22,10 +26,6 @@ function Footer() {
         >
           Contact Admin 
         </button>
-
-        <p className="copyright">
-          © 2026 H.A.F.A CO All rights reserved.
-        </p>
       </footer>
 
       <ContactModal
