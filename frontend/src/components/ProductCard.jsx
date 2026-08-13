@@ -1,9 +1,15 @@
+import { useNavigate } from 'react-router-dom'
+
 function ProductCard({ product }) {
+
+    const navigate = useNavigate()
+
     return(
 
         <article
         className="product-card"
         key={product.id}
+        onClick={() => navigate(`/products/product/${product.id}`)}
         >
 
             <div className="product-image">
@@ -31,7 +37,12 @@ function ProductCard({ product }) {
                     {product.price}
                 </strong>
 
-                <button type="button">
+                <button
+                type="button"
+                onClick={(event) => {
+                    event.stopPropagation()
+                }}
+                >
                     +
                 </button>
 
